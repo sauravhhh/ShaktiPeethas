@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>52 Shakti Peethas — Interactive Map</title>
+<meta name="description" content="Interactive map of the 52 Shakti Peethas (Sati Pith). Tap a pin to open a detail page about that sacred place, including its nearest railway station.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>52 Shakti Peethas</h1>
+  <p>The sacred Sati Piths — where the body parts of Goddess Sati are believed to have fallen — across India, Nepal, Bangladesh, Pakistan, Sri Lanka and Tibet.</p>
+  <span class="count-badge" id="total-count">52 peethas</span>
+</header>
+
+<main>
+  <div class="controls">
+    <input type="search" id="search" placeholder="Search by name, place, state or goddess…" aria-label="Search peethas">
+    <select id="country-filter" aria-label="Filter by country">
+      <option value="">All countries</option>
+    </select>
+  </div>
+
+  <div id="map" role="application" aria-label="Map of the 52 Shakti Peethas"></div>
+  <p class="result-count" id="result-count">52 of 52 peethas shown</p>
+  <p class="result-count">Tap a numbered pin on the map, or a card below, to open that place's detail page in a new tab. Pins marked “approx. location” are sites whose exact spot is unidentified or disputed.</p>
+
+  <div class="grid" id="peeth-list"></div>
+</main>
+
+<footer class="site-footer">
+  <p>52 Shakti Peethas — an interactive pilgrimage map. Locations follow the popular 52-list (the classical list names 51; Patan Devi, Patna, is the 52nd). A few sites are approximate — see the note on each detail page.</p>
+  <p>Map data © OpenStreetMap contributors.</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
