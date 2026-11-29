@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shakti Peetha — 52 Shakti Peethas</title>
+<meta name="description" content="About a Shakti Peetha: the goddess, the body part that fell here, its story, and how to reach it by rail.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>52 Shakti Peethas</h1>
+  <p>About this sacred place</p>
+</header>
+
+<main>
+  <div class="nav-row">
+    <a class="btn secondary" href="index.html">← Back to map</a>
+  </div>
+
+  <div id="not-found" class="notfound" style="display:none">
+    <h2>Peeth not found</h2>
+    <p>That link does not match any of the 52 Shakti Peethas. Please go back to the map and choose a pin.</p>
+    <a class="btn" href="index.html">Back to map</a>
+  </div>
+
+  <div id="detail-content">
+    <div class="detail-hero">
+      <h1 id="peeth-name">Loading…</h1>
+      <p class="place-line" id="peeth-place"></p>
+      <p><span class="tag" id="approx-tag" style="display:none">approx. location</span></p>
+      <div class="facts">
+        <div class="fact"><div class="label">Goddess</div><div class="value" id="fact-goddess"></div></div>
+        <div class="fact"><div class="label">Bhairava</div><div class="value" id="fact-bhairava"></div></div>
+        <div class="fact"><div class="label">Body part that fell here</div><div class="value" id="fact-bodypart"></div></div>
+        <div class="fact"><div class="label">Location</div><div class="value" id="fact-location"></div></div>
+      </div>
+    </div>
+
+    <section class="detail-section">
+      <h2>About this place</h2>
+      <p id="significance"></p>
+    </section>
+
+    <section class="detail-section">
+      <h2>How to reach</h2>
+      <div class="station-box">
+        <p><strong>Nearest railway station:</strong> <span id="station-name"></span> <span id="station-code"></span></p>
+        <p><strong>Distance from the temple:</strong> <span id="station-distance"></span></p>
+        <p id="station-note" style="display:none"></p>
+      </div>
+      <p style="margin-top:12px">
+        <a class="btn saffron" id="google-maps-link" href="https://www.google.com/maps" target="_blank" rel="noopener">Open in Google Maps</a>
+      </p>
+    </section>
+
+    <section class="detail-section">
+      <h2>On the map</h2>
+      <div id="mini-map" role="application" aria-label="Mini map of this peetha"></div>
+    </section>
+
+    <div class="nav-row">
+      <a class="btn secondary" id="prev-link" href="index.html">← Previous peeth</a>
+      <a class="btn secondary" id="next-link" href="index.html">Next peeth →</a>
+      <a class="btn" href="index.html">Back to map</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>52 Shakti Peethas — an interactive pilgrimage map. Map data © OpenStreetMap contributors.</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="detail.js"></script>
+</body>
+</html>
